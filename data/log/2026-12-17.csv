@@ -1035,9 +1035,12 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-16T18:00:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,12.4,14.4,42
 2026-12-16T18:00:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,5,6.8,14
 2026-12-16T18:00:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,4.7,6.2,32
+2026-12-16T18:03:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,6.1,7.3,35
+2026-12-16T18:03:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,10.2,11.8,20
 2026-12-16T18:03:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,8,10.1,61
 2026-12-16T18:03:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,7.2,10,17
 2026-12-16T18:03:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,12.1,15,42
+2026-12-16T18:03:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,4.7,6,17
 2026-12-16T18:03:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,4.9,6.8,31
 2026-12-16T18:06:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,6.2,7.2,34
 2026-12-16T18:06:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,10.4,12,21
@@ -1047,3 +1050,11 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-16T18:06:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,11.9,15,42
 2026-12-16T18:06:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,4.1,5.3,16
 2026-12-16T18:06:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,5.7,6.9,33
+2026-12-16T18:09:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,6.6,7.3,34
+2026-12-16T18:09:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,11.2,13,20
+2026-12-16T18:09:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,8.5,10.2,61
+2026-12-16T18:09:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,8.4,9.7,37
+2026-12-16T18:09:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,6.2,9,19
+2026-12-16T18:09:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,11.9,14.7,41
+2026-12-16T18:09:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,4,5.8,14
+2026-12-16T18:09:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,6.4,7.1,33
