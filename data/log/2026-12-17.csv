@@ -1234,8 +1234,11 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-16T19:00:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,13.4,14.8,36
 2026-12-16T19:00:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,0.7,1.7,318
 2026-12-16T19:00:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,7.6,8.9,29
+2026-12-16T19:03:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,6.2,7.5,50
+2026-12-16T19:03:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,11.9,13.5,20
 2026-12-16T19:03:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,7.3,9.5,17
 2026-12-16T19:03:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,13,14.3,37
+2026-12-16T19:03:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,0.8,2,218
 2026-12-16T19:03:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,7.6,8.7,30
 2026-12-16T19:06:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,6.8,8.4,49
 2026-12-16T19:06:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,12.4,14,19
@@ -1245,3 +1248,13 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-16T19:06:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,12.2,14,39
 2026-12-16T19:06:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,0.8,2,166
 2026-12-16T19:06:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,7.7,8.8,29
+2026-12-16T19:09:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,8.2,10.6,21
+2026-12-16T19:09:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,11.9,13.4,39
+2026-12-16T19:09:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,8.2,9.4,26
+2026-12-16T19:12:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,6.7,8.3,46
+2026-12-16T19:12:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,13.1,14.8,20
+2026-12-16T19:12:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,11.6,12.9,61
+2026-12-16T19:12:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,11.4,13.1,30
+2026-12-16T19:12:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,8.1,10.7,20
+2026-12-16T19:12:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,12.2,13.9,37
+2026-12-16T19:12:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,1.5,2.8,79
