@@ -1329,3 +1329,4 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-16T19:30:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,12.6,14.9,29
 2026-12-16T19:30:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,7.5,10.1,19
 2026-12-16T19:30:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,7.5,8.3,24
+2026-12-16T19:33:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,12.4,14.9,28
