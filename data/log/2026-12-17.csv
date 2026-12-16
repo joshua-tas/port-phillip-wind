@@ -1990,15 +1990,18 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-16T22:48:00Z,bom,94870,Moorabbin Airport,-37.98,145.1,16,24,225
 2026-12-16T22:48:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,17.3,20.6,176
 2026-12-16T22:48:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,26,32.6,187
+2026-12-16T22:48:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,15.5,25.1,241
 2026-12-16T22:48:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,29.2,33.9,219
 2026-12-16T22:48:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,11.8,19.9,180
 2026-12-16T22:48:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,13.7,22.7,187
 2026-12-16T22:48:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,14.3,20.3,198
 2026-12-16T22:48:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,27.6,33.5,183
+2026-12-16T22:51:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,17.5,20.6,179
 2026-12-16T22:51:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,26.9,32.6,187
 2026-12-16T22:51:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,12.9,24.3,238
 2026-12-16T22:51:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,30.1,33.9,217
 2026-12-16T22:51:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,9.7,17.7,177
+2026-12-16T22:51:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,14.4,20.5,180
 2026-12-16T22:51:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,14,19.6,201
 2026-12-16T22:51:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,28.6,34.3,186
 2026-12-16T22:54:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,16.9,21.3,185
@@ -2013,6 +2016,9 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-16T22:57:00Z,bom,95872,Fawkner Beacon,-37.95,144.93,27,33,202.5
 2026-12-16T22:57:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,19.2,24.4,185
 2026-12-16T22:57:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,28.2,32.4,187
+2026-12-16T22:57:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,15.3,24.3,242
+2026-12-16T22:57:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,29.3,32.7,212
+2026-12-16T22:57:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,9.8,17.3,181
 2026-12-16T22:57:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,14.1,20.7,181
 2026-12-16T22:57:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,14.8,19.5,206
 2026-12-16T22:57:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,28.1,34.8,183
@@ -2051,12 +2057,28 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-16T23:00:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,13.4,18.2,184
 2026-12-16T23:00:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,15.3,19.7,208
 2026-12-16T23:00:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,27.3,32.6,188
+2026-12-16T23:01:00Z,bom,94846,Aireys Inlet,-38.46,144.09,18,29,225
 2026-12-16T23:03:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,22.7,28.6,180
+2026-12-16T23:03:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,28.3,35.1,190
 2026-12-16T23:03:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,10.7,19.4,229
 2026-12-16T23:03:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,27.6,33.2,213
 2026-12-16T23:03:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,10.6,19.8,171
 2026-12-16T23:03:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,15.5,23.4,187
 2026-12-16T23:03:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,15.5,20.6,211
+2026-12-16T23:03:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,27.4,33.9,190
+2026-12-16T23:05:00Z,bom,94898,Cerberus,-38.36,145.18,16,25,225
 2026-12-16T23:06:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,23.5,28.6,182
 2026-12-16T23:06:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,28.1,33,189
+2026-12-16T23:06:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,10.2,18.1,230
+2026-12-16T23:06:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,29.7,33.9,214
+2026-12-16T23:06:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,11.4,19.8,182
 2026-12-16T23:06:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,26.4,32.6,191
+2026-12-16T23:07:00Z,bom,95872,Fawkner Beacon,-37.95,144.93,27,31,202.5
+2026-12-16T23:09:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,22.7,27.3,184
+2026-12-16T23:09:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,27.1,32.3,188
+2026-12-16T23:09:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,9.6,18.1,223
+2026-12-16T23:09:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,30,35,217
+2026-12-16T23:09:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,11.7,19.3,185
+2026-12-16T23:09:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,14.4,24.2,186
+2026-12-16T23:09:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,17.8,25.3,209
+2026-12-16T23:09:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,26.4,32.6,192
