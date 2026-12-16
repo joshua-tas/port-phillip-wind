@@ -1,0 +1,253 @@
+{
+ "slug": "port-phillip-wind",
+ "name": "Port Phillip wind",
+ "short": "Phillip Wind",
+ "place": "Port Phillip Bay",
+ "tz": "Australia/Melbourne",
+ "center": [
+  -38.05,
+  144.85
+ ],
+ "zoom": 10,
+ "siblings": [
+  {
+   "name": "Corio Bay wind",
+   "url": "https://joshua-tas.github.io/corio-bay-wind/"
+  },
+  {
+   "name": "Derwent / Hobart wind",
+   "url": "https://joshua-tas.github.io/derwent-wind/"
+  },
+  {
+   "name": "Port Dalrymple wind",
+   "url": "https://joshua-tas.github.io/port-dalrymple-wind/"
+  }
+ ],
+ "bom": {
+  "product": "IDV60801",
+  "stations": [
+   {
+    "id": "94857",
+    "name": "Geelong Racecourse",
+    "lat": -38.17,
+    "lon": 144.38
+   },
+   {
+    "id": "94847",
+    "name": "Point Wilson",
+    "lat": -38.1,
+    "lon": 144.54
+   },
+   {
+    "id": "94854",
+    "name": "Avalon",
+    "lat": -38.03,
+    "lon": 144.48
+   },
+   {
+    "id": "94865",
+    "name": "Laverton",
+    "lat": -37.86,
+    "lon": 144.76
+   },
+   {
+    "id": "95941",
+    "name": "Point Cook",
+    "lat": -37.93,
+    "lon": 144.76
+   },
+   {
+    "id": "94853",
+    "name": "South Channel Island",
+    "lat": -38.31,
+    "lon": 144.8
+   },
+   {
+    "id": "95872",
+    "name": "Fawkner Beacon",
+    "lat": -37.95,
+    "lon": 144.93
+   },
+   {
+    "id": "95864",
+    "name": "St Kilda Harbour RMYS",
+    "lat": -37.86,
+    "lon": 144.96
+   },
+   {
+    "id": "94870",
+    "name": "Moorabbin Airport",
+    "lat": -37.98,
+    "lon": 145.1
+   },
+   {
+    "id": "94871",
+    "name": "Frankston Beach",
+    "lat": -38.15,
+    "lon": 145.12
+   },
+   {
+    "id": "94876",
+    "name": "Frankston (Ballam Park)",
+    "lat": -38.15,
+    "lon": 145.16
+   },
+   {
+    "id": "95936",
+    "name": "Melbourne (Olympic Park)",
+    "lat": -37.83,
+    "lon": 144.98
+   },
+   {
+    "id": "94846",
+    "name": "Aireys Inlet",
+    "lat": -38.46,
+    "lon": 144.09
+   },
+   {
+    "id": "94863",
+    "name": "She Oaks",
+    "lat": -37.91,
+    "lon": 144.13
+   },
+   {
+    "id": "94898",
+    "name": "Cerberus",
+    "lat": -38.36,
+    "lon": 145.18
+   }
+  ]
+ },
+ "pv": {
+  "stations": [
+   {
+    "id": "pv_wilsonspit",
+    "name": "Geelong (Wilson Spit)",
+    "lat": -38.1795,
+    "lon": 144.5962,
+    "uid": "fd52d69f-5898-48b3-b782-2cbac71b39be",
+    "path": "au_vic_portphillip/upstream/measured/wind/_failover_wind_wilsonspit"
+   },
+   {
+    "id": "pv_lonsdale",
+    "name": "Point Lonsdale",
+    "lat": -38.2919,
+    "lon": 144.6139,
+    "uid": "ad848b28-1a21-4c13-b0df-4627a2d9a024",
+    "path": "au_vic_portphillip/upstream/measured/wind/_failover_wind_lonsdalelighthouse"
+   },
+   {
+    "id": "pv_hovell",
+    "name": "Hovell Pile",
+    "lat": -38.3271,
+    "lon": 144.8987,
+    "uid": "a673c1b7-160f-4e1e-bbe9-47439738c08c",
+    "path": "au_vic_portphillip/upstream/measured/wind/_failover_wind_hovell"
+   },
+   {
+    "id": "pv_breakwater",
+    "name": "Breakwater Pier (Williamstown)",
+    "lat": -37.8639,
+    "lon": 144.9021,
+    "uid": "d3cdd299-960b-42ea-9ec3-14dff46bc767",
+    "path": "au_vic_portphillip/upstream/measured/wind/_failover_wind_breakwater"
+   },
+   {
+    "id": "pv_webb",
+    "name": "Webb Dock",
+    "lat": -37.8433,
+    "lon": 144.9061,
+    "uid": "d9459099-7879-4a5f-b0cc-bced2e9cbac8",
+    "path": "au_vic_portphillip/upstream/measured/wind/_failover_wind_webb"
+   },
+   {
+    "id": "pv_vts",
+    "name": "Melbourne VTS",
+    "lat": -37.8228,
+    "lon": 144.9083,
+    "uid": "e9a6292f-69d4-494f-9897-c3cb61556669",
+    "path": "au_vic_portphillip/upstream/measured/wind/_failover_wind_smc"
+   },
+   {
+    "id": "pv_southwharf",
+    "name": "South Wharf",
+    "lat": -37.8203,
+    "lon": 144.9183,
+    "uid": "c32da177-b845-4a26-a57f-4701945df703",
+    "path": "au_vic_portphillip/upstream/measured/wind/_failover_wind_southwharf"
+   },
+   {
+    "id": "pv_fawkner",
+    "name": "Fawkner Beacon (Ports Victoria)",
+    "lat": -37.95,
+    "lon": 144.93,
+    "uid": "fd1f8948-7765-4221-a71f-8d1824f76430",
+    "path": "au_vic_portphillip/upstream/measured/wind/_failover_wind_fawkner"
+   }
+  ]
+ },
+ "rems": null,
+ "om": {
+  "grid": [
+   [
+    "Corio Bay",
+    -38.12,
+    144.45
+   ],
+   [
+    "Port Phillip Heads",
+    -38.3,
+    144.62
+   ],
+   [
+    "Southern bay",
+    -38.25,
+    144.8
+   ],
+   [
+    "Mornington / Dromana",
+    -38.28,
+    144.97
+   ],
+   [
+    "Mid bay west",
+    -38.08,
+    144.72
+   ],
+   [
+    "Mid bay east",
+    -38.05,
+    144.95
+   ],
+   [
+    "Mordialloc offshore",
+    -38.0,
+    145.05
+   ],
+   [
+    "Brighton offshore",
+    -37.93,
+    144.99
+   ],
+   [
+    "Hobsons Bay",
+    -37.88,
+    144.9
+   ],
+   [
+    "Point Cook offshore",
+    -37.97,
+    144.82
+   ]
+  ]
+ },
+ "web": [
+  [
+   "BayWinds – Port Phillip",
+   -38.05,
+   144.85,
+   "https://www.baywx.com.au",
+   "Graphs of BOM stations (Point Wilson, Geelong Racecourse, Fawkner Beacon, St Kilda, Frankston, Cerberus, South Channel Is.)"
+  ]
+ ]
+}
