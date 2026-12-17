@@ -954,6 +954,9 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-17T17:39:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,13.2,16.1,179
 2026-12-17T17:39:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,12.2,15.9,179
 2026-12-17T17:42:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,18.4,22.8,160
+2026-12-17T17:42:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,16.6,19.5,152
+2026-12-17T17:42:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,6.6,10.9,193
+2026-12-17T17:42:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,20.9,23.8,187
 2026-12-17T17:42:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,13.3,19.7,173
 2026-12-17T17:45:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,18.1,22.2,163
 2026-12-17T17:45:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,16.2,20.3,157
@@ -963,3 +966,13 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-17T17:45:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,15.4,20.6,173
 2026-12-17T17:45:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,13,16.6,182
 2026-12-17T17:45:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,11.9,16.4,181
+2026-12-17T17:48:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,17.8,22.3,164
+2026-12-17T17:48:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,16.6,20.6,170
+2026-12-17T17:51:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,17.1,22.3,163
+2026-12-17T17:51:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,16,20.3,157
+2026-12-17T17:51:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,5.7,12.9,204
+2026-12-17T17:51:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,20.5,22.7,179
+2026-12-17T17:51:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,9,17.6,172
+2026-12-17T17:51:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,17.1,21.7,169
+2026-12-17T17:51:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,13.7,16.9,184
+2026-12-17T17:51:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,13.2,17.3,177
