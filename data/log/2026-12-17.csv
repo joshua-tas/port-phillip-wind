@@ -2732,3 +2732,6 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-17T02:21:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,19.9,28.2,184
 2026-12-17T02:21:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,20.4,25.8,201
 2026-12-17T02:21:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,29.1,37,172
+2026-12-17T02:24:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,30.8,35.3,203
+2026-12-17T02:24:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,21.4,28.2,176
+2026-12-17T02:24:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,28.9,37,177
