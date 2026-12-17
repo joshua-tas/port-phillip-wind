@@ -3439,3 +3439,24 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-17T05:48:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,21,27.9,177
 2026-12-17T05:48:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,20.2,28.1,199
 2026-12-17T05:48:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,29.6,35.4,177
+2026-12-17T05:51:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,24.9,29,166
+2026-12-17T05:51:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,22,27.9,184
+2026-12-17T05:54:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,25.1,30.2,168
+2026-12-17T05:54:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,23.2,27.9,169
+2026-12-17T05:54:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,10.9,25.9,224
+2026-12-17T05:54:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,31.2,36.1,199
+2026-12-17T05:54:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,12.6,22.3,173
+2026-12-17T05:54:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,21.5,27.8,174
+2026-12-17T05:54:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,18.8,25.6,188
+2026-12-17T05:54:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,27.9,34.6,181
+2026-12-17T06:00:00Z,openmeteo,om0,Corio Bay,-38.066784,144.38762,14.4,31.9,182
+2026-12-17T06:00:00Z,openmeteo,om1,Port Phillip Heads,-38.207382,144.65587,20.3,39.1,196
+2026-12-17T06:00:00Z,openmeteo,om10,BayWinds – Port Phillip,-38.066784,144.87213,24.4,32.7,192
+2026-12-17T06:00:00Z,openmeteo,om2,Southern bay,-38.207382,144.65587,20.3,39.1,196
+2026-12-17T06:00:00Z,openmeteo,om3,Mornington / Dromana,-38.34798,145.04736,14.5,32.5,207
+2026-12-17T06:00:00Z,openmeteo,om4,Mid bay west,-37.996487,144.55644,18.5,35.0,191
+2026-12-17T06:00:00Z,openmeteo,om5,Mid bay east,-38.066784,145.1144,14.6,19.8,206
+2026-12-17T06:00:00Z,openmeteo,om6,Mordialloc offshore,-37.926186,145.08725,13.7,33.2,199
+2026-12-17T06:00:00Z,openmeteo,om7,Brighton offshore,-37.85589,145.0134,14.2,33.6,187
+2026-12-17T06:00:00Z,openmeteo,om8,Hobsons Bay,-37.85589,144.89276,14.9,19.6,181
+2026-12-17T06:00:00Z,openmeteo,om9,Point Cook offshore,-37.926186,144.72484,16.5,31.9,192
