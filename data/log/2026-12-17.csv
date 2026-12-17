@@ -3462,7 +3462,12 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-17T05:54:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,18.8,25.6,188
 2026-12-17T05:54:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,27.9,34.6,181
 2026-12-17T05:57:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,25.9,30.2,168
+2026-12-17T05:57:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,25.3,30.5,171
+2026-12-17T05:57:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,11.3,23.5,225
+2026-12-17T05:57:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,30.6,36,200
+2026-12-17T05:57:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,13.6,22.3,169
 2026-12-17T05:57:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,21.5,28,166
+2026-12-17T05:57:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,18.6,25.6,194
 2026-12-17T05:57:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,28.3,35.7,183
 2026-12-17T06:00:00Z,bom,94846,Aireys Inlet,-38.46,144.09,17,28,225
 2026-12-17T06:00:00Z,bom,94847,Point Wilson,-38.1,144.54,24,29,180
@@ -3507,7 +3512,12 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-17T06:03:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,19,24.6,192
 2026-12-17T06:03:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,27,34.3,178
 2026-12-17T06:06:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,23.7,30,169
+2026-12-17T06:06:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,25.1,30.5,166
+2026-12-17T06:06:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,10,22.8,220
+2026-12-17T06:06:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,30.7,37.1,196
+2026-12-17T06:06:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,13,23,172
 2026-12-17T06:06:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,18.9,27.6,180
+2026-12-17T06:06:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,19.1,24.6,189
 2026-12-17T06:08:00Z,bom,94870,Moorabbin Airport,-37.98,145.1,16,26,202.5
 2026-12-17T06:09:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,22.3,27.2,169
 2026-12-17T06:09:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,25.8,30.7,167
