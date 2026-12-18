@@ -3468,3 +3468,6 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-18T06:21:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,22,28.6,180
 2026-12-18T06:21:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,17,22.1,186
 2026-12-18T06:21:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,18.3,25.6,169
+2026-12-18T06:24:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,22.1,27.7,169
+2026-12-18T06:24:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,12.4,20.6,169
+2026-12-18T06:24:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,22.5,28.6,179
