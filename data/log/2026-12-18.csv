@@ -3525,7 +3525,12 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-18T06:33:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,16.6,21.2,192
 2026-12-18T06:33:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,15.1,23.8,163
 2026-12-18T06:36:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,23.7,28.1,172
+2026-12-18T06:36:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,18.5,26.1,169
 2026-12-18T06:36:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,7.5,16.4,217
+2026-12-18T06:36:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,20.7,25.1,174
+2026-12-18T06:36:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,11.4,19.2,174
+2026-12-18T06:36:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,20.3,26.1,183
+2026-12-18T06:36:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,18.1,25.4,192
 2026-12-18T06:36:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,14.6,24.1,162
 2026-12-18T06:39:00Z,bom,94865,Laverton,-37.86,144.76,17,23,180
 2026-12-18T06:39:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,22.9,28.1,171
@@ -3545,7 +3550,12 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-18T06:42:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,18.5,24.8,202
 2026-12-18T06:42:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,17.8,25.3,171
 2026-12-18T06:45:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,23.9,28.7,172
+2026-12-18T06:45:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,18.7,24.7,171
 2026-12-18T06:45:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,8.7,19.3,221
+2026-12-18T06:45:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,18.9,22.5,182
+2026-12-18T06:45:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,13.9,24,179
+2026-12-18T06:45:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,22.9,29.6,186
+2026-12-18T06:45:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,18.1,23.6,201
 2026-12-18T06:45:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,14.5,21.1,166
 2026-12-18T06:48:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,23.2,28.1,165
 2026-12-18T06:48:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,20.8,24.8,167
@@ -3566,3 +3576,29 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-18T06:54:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,17.9,25.4,180
 2026-12-18T06:54:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,17.4,23.8,200
 2026-12-18T06:54:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,14.6,24.7,162
+2026-12-18T06:57:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,23.3,27.8,170
+2026-12-18T06:57:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,20,25.5,174
+2026-12-18T06:57:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,7.8,16.5,218
+2026-12-18T06:57:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,18,22.8,178
+2026-12-18T06:57:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,13.8,25.7,184
+2026-12-18T06:57:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,18.9,27.1,183
+2026-12-18T06:57:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,16.3,21.7,200
+2026-12-18T06:57:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,13.9,23,165
+2026-12-18T07:00:00Z,bom,94846,Aireys Inlet,-38.46,144.09,14,21,202.5
+2026-12-18T07:00:00Z,bom,94863,She Oaks,-37.91,144.13,10,16,157.5
+2026-12-18T07:00:00Z,bom,94870,Moorabbin Airport,-37.98,145.1,14,19,180
+2026-12-18T07:00:00Z,bom,94871,Frankston Beach,-38.15,145.12,10,18,180
+2026-12-18T07:00:00Z,bom,94876,Frankston (Ballam Park),-38.15,145.16,8,13,180
+2026-12-18T07:00:00Z,bom,94898,Cerberus,-38.36,145.18,11,18,180
+2026-12-18T07:00:00Z,bom,95936,Melbourne (Olympic Park),-37.83,144.98,9,17,180
+2026-12-18T07:00:00Z,openmeteo,om0,Corio Bay,-38.066784,144.38762,8.9,22.2,169
+2026-12-18T07:00:00Z,openmeteo,om1,Port Phillip Heads,-38.207382,144.65587,13.1,26.8,176
+2026-12-18T07:00:00Z,openmeteo,om10,BayWinds – Port Phillip,-38.066784,144.87213,17.2,23.9,184
+2026-12-18T07:00:00Z,openmeteo,om2,Southern bay,-38.207382,144.65587,13.1,26.8,176
+2026-12-18T07:00:00Z,openmeteo,om3,Mornington / Dromana,-38.34798,145.04736,10.8,23.3,179
+2026-12-18T07:00:00Z,openmeteo,om4,Mid bay west,-37.996487,144.55644,12.2,23.9,169
+2026-12-18T07:00:00Z,openmeteo,om5,Mid bay east,-38.066784,145.1144,11.0,15.4,176
+2026-12-18T07:00:00Z,openmeteo,om6,Mordialloc offshore,-37.926186,145.08725,10.9,27.6,183
+2026-12-18T07:00:00Z,openmeteo,om7,Brighton offshore,-37.85589,145.0134,12.1,29.5,188
+2026-12-18T07:00:00Z,openmeteo,om8,Hobsons Bay,-37.85589,144.89276,13.5,18.5,187
+2026-12-18T07:00:00Z,openmeteo,om9,Point Cook offshore,-37.926186,144.72484,13.2,26.2,175
