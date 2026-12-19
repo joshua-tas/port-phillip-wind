@@ -1,0 +1,12 @@
+time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
+2026-12-19T13:00:00Z,openmeteo,om0,Corio Bay,-38.066784,144.38762,5.2,12.4,166
+2026-12-19T13:00:00Z,openmeteo,om1,Port Phillip Heads,-38.207382,144.65587,9.4,17.1,176
+2026-12-19T13:00:00Z,openmeteo,om10,BayWinds – Port Phillip,-38.066784,144.87213,12.3,17.9,173
+2026-12-19T13:00:00Z,openmeteo,om2,Southern bay,-38.207382,144.65587,9.4,17.1,176
+2026-12-19T13:00:00Z,openmeteo,om3,Mornington / Dromana,-38.34798,145.04736,5.3,11.7,182
+2026-12-19T13:00:00Z,openmeteo,om4,Mid bay west,-37.996487,144.55644,7.4,12.8,172
+2026-12-19T13:00:00Z,openmeteo,om5,Mid bay east,-38.066784,145.1144,5.0,9.1,163
+2026-12-19T13:00:00Z,openmeteo,om6,Mordialloc offshore,-37.926186,145.08725,5.5,13.6,168
+2026-12-19T13:00:00Z,openmeteo,om7,Brighton offshore,-37.85589,145.0134,6.1,14.4,169
+2026-12-19T13:00:00Z,openmeteo,om8,Hobsons Bay,-37.85589,144.89276,7.6,11.5,170
+2026-12-19T13:00:00Z,openmeteo,om9,Point Cook offshore,-37.926186,144.72484,8.2,15.7,170
