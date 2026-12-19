@@ -3079,3 +3079,4 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-19T04:18:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,21.9,26.4,198
 2026-12-19T04:18:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,18.4,22.1,205
 2026-12-19T04:18:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,10.4,17.2,151
+2026-12-19T04:21:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,19.5,23.1,179
