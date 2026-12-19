@@ -1303,3 +1303,4 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-19T19:27:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,2.7,4.1,121
 2026-12-19T19:27:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,5.2,7.4,115
 2026-12-19T19:27:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,2.7,8.9,92
+2026-12-19T19:30:00Z,bom,94871,Frankston Beach,-38.15,145.12,0,0,
