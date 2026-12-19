@@ -2189,3 +2189,23 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-18T23:51:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,7.5,14,166
 2026-12-18T23:51:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,11.2,15.4,174
 2026-12-18T23:51:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,10.1,13.5,205
+2026-12-18T23:54:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,12,16.3,176
+2026-12-18T23:54:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,9.4,13.8,166
+2026-12-18T23:54:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,7.7,16.1,218
+2026-12-18T23:54:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,14.4,21.1,163
+2026-12-18T23:57:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,19.8,23.2,180
+2026-12-18T23:57:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,9.1,14.3,184
+2026-12-18T23:57:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,11.2,15.2,190
+2026-12-18T23:57:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,10.9,13.8,192
+2026-12-18T23:57:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,15.2,19.8,173
+2026-12-19T00:00:00Z,openmeteo,om0,Corio Bay,-38.066784,144.38762,8.9,21.8,167
+2026-12-19T00:00:00Z,openmeteo,om1,Port Phillip Heads,-38.207382,144.65587,13.9,27.6,181
+2026-12-19T00:00:00Z,openmeteo,om10,BayWinds – Port Phillip,-38.066784,144.87213,15.0,19.8,182
+2026-12-19T00:00:00Z,openmeteo,om2,Southern bay,-38.207382,144.65587,13.9,27.6,181
+2026-12-19T00:00:00Z,openmeteo,om3,Mornington / Dromana,-38.34798,145.04736,10.2,22.9,180
+2026-12-19T00:00:00Z,openmeteo,om4,Mid bay west,-37.996487,144.55644,11.1,22.4,170
+2026-12-19T00:00:00Z,openmeteo,om5,Mid bay east,-38.066784,145.1144,7.2,9.7,195
+2026-12-19T00:00:00Z,openmeteo,om6,Mordialloc offshore,-37.926186,145.08725,7.2,19.6,199
+2026-12-19T00:00:00Z,openmeteo,om7,Brighton offshore,-37.85589,145.0134,8.3,21.8,192
+2026-12-19T00:00:00Z,openmeteo,om8,Hobsons Bay,-37.85589,144.89276,9.8,13.2,183
+2026-12-19T00:00:00Z,openmeteo,om9,Point Cook offshore,-37.926186,144.72484,11.1,23.1,175
