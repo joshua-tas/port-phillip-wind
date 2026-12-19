@@ -1365,6 +1365,10 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-19T19:42:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,3.9,6.3,170
 2026-12-19T19:42:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,4.1,6.9,101
 2026-12-19T19:42:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,4.1,7.4,103
+2026-12-19T19:45:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,4.3,7.1,86
+2026-12-19T19:45:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,4.3,6.7,160
+2026-12-19T19:45:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,2.8,4,141
+2026-12-19T19:45:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,2,4.2,159
 2026-12-19T19:45:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,5.4,7.5,107
 2026-12-19T19:48:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,5.8,7.9,94
 2026-12-19T19:48:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,4.2,6.4,145
@@ -1374,3 +1378,14 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-19T19:48:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,3.1,5.4,157
 2026-12-19T19:48:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,3.8,7,111
 2026-12-19T19:48:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,3.8,7.5,116
+2026-12-19T19:51:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,1.5,3.4,145
+2026-12-19T19:51:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,1.5,4.9,158
+2026-12-19T19:51:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,4.7,9,111
+2026-12-19T19:54:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,5.6,7.4,97
+2026-12-19T19:54:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,6.6,8.9,109
+2026-12-19T19:54:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,2.8,4.4,134
+2026-12-19T19:54:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,3.1,6.2,183
+2026-12-19T19:54:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,2.3,3.6,128
+2026-12-19T19:54:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,0.7,1.7,179
+2026-12-19T19:54:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,6.1,9,110
+2026-12-19T19:54:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,6.2,8.5,124
