@@ -2387,3 +2387,25 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-19T00:51:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,12.5,16,202
 2026-12-19T00:51:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,12.4,17.6,184
 2026-12-19T00:51:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,12.2,20.1,150
+2026-12-19T00:54:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,14.5,17.4,176
+2026-12-19T00:54:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,9.2,18.4,196
+2026-12-19T00:54:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,13,20.1,146
+2026-12-19T00:57:00Z,pv,pv_breakwater,Breakwater Pier (Williamstown),-37.8639,144.9021,13.5,16.7,180
+2026-12-19T00:57:00Z,pv,pv_fawkner,Fawkner Beacon (Ports Victoria),-37.95,144.93,13.7,18.6,176
+2026-12-19T00:57:00Z,pv,pv_hovell,Hovell Pile,-38.3271,144.8987,9.4,18.4,196
+2026-12-19T00:57:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,17.9,20.6,172
+2026-12-19T00:57:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,10.1,15.6,184
+2026-12-19T00:57:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,12.8,18,191
+2026-12-19T00:57:00Z,pv,pv_webb,Webb Dock,-37.8433,144.9061,12.8,16.8,201
+2026-12-19T00:57:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,11.8,20.7,153
+2026-12-19T01:00:00Z,openmeteo,om0,Corio Bay,-38.066784,144.38762,8.9,22.2,163
+2026-12-19T01:00:00Z,openmeteo,om1,Port Phillip Heads,-38.207382,144.65587,13.4,27.6,181
+2026-12-19T01:00:00Z,openmeteo,om10,BayWinds – Port Phillip,-38.066784,144.87213,14.6,19.8,188
+2026-12-19T01:00:00Z,openmeteo,om2,Southern bay,-38.207382,144.65587,13.4,27.6,181
+2026-12-19T01:00:00Z,openmeteo,om3,Mornington / Dromana,-38.34798,145.04736,10.3,23.5,176
+2026-12-19T01:00:00Z,openmeteo,om4,Mid bay west,-37.996487,144.55644,10.8,22.2,167
+2026-12-19T01:00:00Z,openmeteo,om5,Mid bay east,-38.066784,145.1144,8.0,10.3,200
+2026-12-19T01:00:00Z,openmeteo,om6,Mordialloc offshore,-37.926186,145.08725,8.1,21.8,205
+2026-12-19T01:00:00Z,openmeteo,om7,Brighton offshore,-37.85589,145.0134,8.8,23.3,199
+2026-12-19T01:00:00Z,openmeteo,om8,Hobsons Bay,-37.85589,144.89276,10.0,13.4,187
+2026-12-19T01:00:00Z,openmeteo,om9,Point Cook offshore,-37.926186,144.72484,10.8,23.1,172
