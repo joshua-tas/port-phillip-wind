@@ -1628,3 +1628,7 @@ time_utc,source,id,name,lat,lon,kn,gust_kn,dir_deg
 2026-12-19T21:00:00Z,openmeteo,om7,Brighton offshore,-37.85589,145.0134,0.3,5.2,45
 2026-12-19T21:00:00Z,openmeteo,om8,Hobsons Bay,-37.85589,144.89276,0.7,3.3,45
 2026-12-19T21:00:00Z,openmeteo,om9,Point Cook offshore,-37.926186,144.72484,0.7,5.1,247
+2026-12-19T21:00:00Z,pv,pv_lonsdale,Point Lonsdale,-38.2919,144.6139,2.4,5.4,203
+2026-12-19T21:00:00Z,pv,pv_southwharf,South Wharf,-37.8203,144.9183,2.6,5.5,38
+2026-12-19T21:00:00Z,pv,pv_vts,Melbourne VTS,-37.8228,144.9083,4.2,6.4,110
+2026-12-19T21:00:00Z,pv,pv_wilsonspit,Geelong (Wilson Spit),-38.1795,144.5962,3.3,5.6,102
